@@ -13,6 +13,12 @@ A student study planner app built with Flutter. Create and manage assignments, k
 
 The sign-in screen is a local demonstration; it does not connect to an authentication provider. Data is stored on the device using SharedPreferences.
 
+## Open on iPhone
+
+Open the published web version in Safari and use **Share → Add to Home Screen**. The PWA keeps tasks and progress in the browser on that device. It does not require TestFlight.
+
+Web source is in `web/`. The `docs/` directory contains the static site used by GitHub Pages.
+
 ## Build a release APK
 
 ```sh
